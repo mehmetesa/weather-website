@@ -1,24 +1,38 @@
-# ☁️ Modern Weather App
+# Weather
 
-Şık, minimalist ve **Open-Meteo API** kullanarak gerçek zamanlı veriler sunan bir hava durumu uygulaması. Bu uygulama, herhangi bir API anahtarı gerektirmeden dünya genelindeki tüm şehirlerin hava durumu bilgilerine anında ulaşmanızı sağlar.
+A small weather page. Type the name of a city and see its current weather. No account or API key is needed.
 
-## ✨ Özellikler
+**Live demo:** [mehmet-esat.github.io/WEATHER](https://mehmet-esat.github.io/WEATHER/)
 
-* 🌐 **Gerçek Zamanlı Veri:** Open-Meteo altyapısı ile güncel hava durumu bilgileri.
-* 💎 **Modern Tasarım:** Glassmorphism (Buzlu Cam) efekti ile estetik arayüz.
-* 📱 **Responsive:** Mobil, tablet ve masaüstü cihazlarla tam uyumlu.
-* 🔍 **Akıllı Arama:** Geocoding API sayesinde şehir isimlerinden otomatik koordinat bulma.
-* 🎨 **Dinamik İkonlar:** WMO kodlarına göre otomatik değişen ikon seti.
-* 🚀 **Sıfır Kurulum:** Herhangi bir API Key veya üyelik gerektirmez.
+## Features
 
-## 🛠️ Kullanılan Teknolojiler
+- Current weather for cities around the world
+- City names are turned into coordinates automatically
+- Icons that match the weather code
+- A layout for phones, tablets and desktops
 
-Uygulama, saf JavaScript (Vanilla JS) mimarisiyle inşa edilmiştir:
+## Run
 
-- **HTML5** & **CSS3** (Custom Animations & Flexbox)
-- **JavaScript (ES6+)** (Fetch API & Async/Await)
-- **API:** [Open-Meteo](https://open-meteo.com/)
+Open `index.html` in a browser. There is nothing to install or build.
 
-## 🌐 Link
-https://mehmetesa.github.io/WEATHER/
+## How it works
 
+1. The city name is sent to the geocoding service of Open-Meteo, which returns coordinates.
+2. The coordinates are used to request the current weather.
+3. The weather code in the answer selects the icon.
+
+## Files
+
+| File | Content |
+| --- | --- |
+| `index.html` | Page, search and requests |
+| `style.css` | Styles |
+| `script.js` | Icon table |
+
+## Data and images
+
+Weather data comes from [Open-Meteo](https://open-meteo.com/). Icons are loaded from Flaticon and Icons8, and the font from Google Fonts. An internet connection is required.
+
+## Built with
+
+HTML, CSS and JavaScript, without libraries.
